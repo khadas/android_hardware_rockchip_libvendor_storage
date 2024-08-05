@@ -27,6 +27,7 @@ cc_library_shared {
     srcs: [
         "vendor_storage.c",
     ],
+    export_include_dirs: ["."],
     cflags: ["-Wall", "-Werror", "-Wno-unused-function"],
 }
 

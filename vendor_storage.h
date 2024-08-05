@@ -18,6 +18,10 @@
 #ifndef VENDOR_STORAGE_H_
 #define VENDOR_STORAGE_H_
 
+#ifdef __cplusplus
+extern "C" {
+#endif
+
 typedef         unsigned short    uint16;
 typedef         unsigned int        uint32;
 typedef         unsigned char       uint8;
@@ -77,5 +81,9 @@ int emmc_vendor_write(uint32 id, void *pbuf, uint32 size);
  * rerurn： ret>0 succes   ret<0 failed
  */
 int emmc_vendor_read(uint32 id, void *pbuf, uint32 size);
+
+#ifdef __cplusplus
+}
+#endif
 
 #endif
